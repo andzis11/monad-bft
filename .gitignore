@@ -9,7 +9,6 @@
 /docker/devnet/monad/config/forkpoint.toml
 
 test-keys
-.vscode
 *.swp
 .idea
 .cargo/config.toml
@@ -18,3 +17,5 @@ test-keys
 .devcontainer
 /venv
 /logs
+config.bat
+node_modules
